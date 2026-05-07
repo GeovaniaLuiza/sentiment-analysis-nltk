@@ -21,15 +21,3 @@ Projeto de análise de sentimentos utilizando Python e NLTK.
 pip install -r requirements.txt
 python main.py
 
----
-
-Também posso gerar para você:
-
-- 📓 versão Jupyter Notebook
-- 📄 relatório ABNT completo
-- 📊 slides prontos para apresentação
-- 🌐 versão com Streamlit
-- 🤖 versão usando scikit-learn
-- 🧠 versão com IA moderna (BERT/Transformers)
-- 🐳 versão com Docker
-- ☁️ deploy online
